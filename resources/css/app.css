@@ -1,0 +1,28 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+@source '../**/*.blade.php';
+@source '../**/*.js';
+
+@theme {
+    --font-sans: 'Roboto', ui-sans-serif, system-ui, -apple-system, 'Segoe UI', Helvetica, Arial, sans-serif,
+        'Apple Color Emoji', 'Segoe UI Emoji';
+
+    /* Oovatech brand palette */
+    --color-brand: #2e7d6b;
+    --color-brand-hover: #245f50;
+    --color-brand-light: #3fa588;
+    --color-brand-dark: #1e2422;
+    --color-ink: #1e2422;
+    --color-muted: #55635e;
+    --color-field: #cdd9d3;
+    --color-canvas: #f4f8f6;
+}
+
+/* Subtle autofill fix so inputs keep the white field look */
+input:-webkit-autofill,
+input:-webkit-autofill:focus {
+    -webkit-box-shadow: 0 0 0 1000px #fff inset;
+    box-shadow: 0 0 0 1000px #fff inset;
+}
